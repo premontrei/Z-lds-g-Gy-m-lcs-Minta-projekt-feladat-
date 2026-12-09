@@ -1,1 +1,2 @@
-# Zöldség-Gyümölcs nagyker működését elősegítő webes alkalmazás (Minta projekt feladat)
+# Zöldség-Gyümölcs nagyker működését elősegítő webes alkalmazás 
+## (Minta projekt feladat)
