@@ -1,0 +1,1 @@
+# Z-lds-g-Gy-m-lcs-Minta-projekt-feladat-
